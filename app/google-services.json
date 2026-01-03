@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "870424059850",
+    "project_id": "kino-app1",
+    "storage_bucket": "kino-app1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:870424059850:android:6b7cb5d1c5bb0d5a867933",
+        "android_client_info": {
+          "package_name": "com.example.kinoapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB1RjZxNgfUHll9oknqWyuoSXxQ_sRqeL0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
